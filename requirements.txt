@@ -1,4 +1,4 @@
-scrapling
+scrapling[fetchers]==0.5.4
 jinja2
 curl_cffi
 browserforge
